@@ -1,0 +1,14 @@
+{
+    "KAPPA": {
+        "formula_text": "(custo * 1.05) * 2.0",
+        "descricao": "(Custo + 5%) x 2.0 \u2192 Arredondar para X.90"
+    },
+    "PUMA": {
+        "formula_text": "custo * 2.4",
+        "descricao": "Custo x 2.4 \u2192 Arredondar para X.90"
+    },
+    "PENALTY": {
+        "formula_text": "custo*2.3",
+        "descricao": "teste"
+    }
+}
